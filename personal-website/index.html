@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naeem Islam - Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="brand">
+                <span class="brand-mark">N</span>
+                <div>
+                    <p class="brand-name">Naeem Islam</p>
+                    <p class="brand-label">CSE Student • Tutor • Developer</p>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#works" class="nav-link">Works</a></li>
+                <li><a href="#experiences" class="nav-link">Experiences</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+            <button class="hamburger" aria-label="Toggle menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero section reveal">
+        <div class="container hero-grid">
+            <div class="hero-copy">
+                <span class="hero-badge">CSE Student • Tutor • Developer</span>
+                <h1>Building strong learners and modern software solutions.</h1>
+                <p>I'm Naeem Islam, a Computer Science & Engineering student from Bangladesh. I combine tutoring experience with development skills to create intuitive digital experiences and support academic success.</p>
+                <div class="hero-actions">
+                    <a href="#works" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Let's Connect</a>
+                </div>
+                <div class="hero-typing">
+                    <span>Professional identity:</span>
+                    <span class="typing-text" id="typingText"></span>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-card">
+                        <h3><span data-target="3">0</span>+</h3>
+                        <p>Years Teaching</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>8–12</h3>
+                        <p>Academic Tutor</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>Future</h3>
+                        <p>Software Developer</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-blob"></div>
+                <div class="hero-image-wrapper">
+                    <img src="assets/profile-photo.jpg" alt="Naeem Islam" class="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section reveal">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">About Me</p>
+                <h2>Professional education, tutoring, and software development focus.</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-copy">
+                    <p>I am a Computer Science and Engineering student in Bangladesh. For more than three years, I have taught Physics, Chemistry, Mathematics, Biology, and ICT to students from Class 8 to Class 12.</p>
+                    <p>My teaching approach is built on clarity, confidence, and active understanding. I simplify difficult topics so learners can grasp core concepts, solve problems smartly, and excel in exams.</p>
+                    <p>Alongside tutoring, I am building skills in web development, Java, JavaScript, SQL, Python, UI design, and full-stack development. I’m focused on creating practical software solutions while helping students succeed academically.</p>
+                </div>
+                <div class="about-panel">
+                    <div class="about-image-card">
+                        <img src="assets/profile-photo.jpg" alt="Naeem Islam">
+                    </div>
+                    <div class="highlight-grid">
+                        <div class="highlight-card">
+                            <strong>3+ Years</strong>
+                            <p>Private Tutoring</p>
+                        </div>
+                        <div class="highlight-card">
+                            <strong>5 Core</strong>
+                            <p>Physics, Chemistry, Math, Biology, ICT</p>
+                        </div>
+                        <div class="highlight-card">
+                            <strong>CSE Student</strong>
+                            <p>Computer Science & Engineering</p>
+                        </div>
+                        <div class="highlight-card">
+                            <strong>Future</strong>
+                            <p>Software Developer</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="works" class="section reveal">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">Portfolio</p>
+                <h2>Projects that combine education and development.</h2>
+            </div>
+            <div class="works-grid">
+                <article class="project-card">
+                    <div class="card-top">
+                        <span class="card-icon">📚</span>
+                        <span class="tag">Web App</span>
+                    </div>
+                    <h3>Student Management System</h3>
+                    <p>A modern dashboard for tracking student records, grades, and attendance with polished usability.</p>
+                    <p class="project-stack">HTML • CSS • JavaScript • SQL</p>
+                    <div class="project-actions">
+                        <a href="#" class="btn btn-secondary">Live Preview</a>
+                        <a href="#" class="btn btn-outline">Details</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="card-top">
+                        <span class="card-icon">📗</span>
+                        <span class="tag">E-Commerce</span>
+                    </div>
+                    <h3>Online Bookstore Website</h3>
+                    <p>An e-commerce platform for academic and leisure books with user-friendly browsing and checkout.</p>
+                    <p class="project-stack">HTML • CSS • JavaScript • Python</p>
+                    <div class="project-actions">
+                        <a href="#" class="btn btn-secondary">Live Preview</a>
+                        <a href="#" class="btn btn-outline">Details</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="card-top">
+                        <span class="card-icon">🖥️</span>
+                        <span class="tag">Portfolio</span>
+                    </div>
+                    <h3>Personal Portfolio Website</h3>
+                    <p>A responsive personal portfolio highlighting skills, experience, and tutoring strengths.</p>
+                    <p class="project-stack">HTML • CSS • JavaScript</p>
+                    <div class="project-actions">
+                        <a href="#" class="btn btn-secondary">Live Preview</a>
+                        <a href="#" class="btn btn-outline">Details</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="card-top">
+                        <span class="card-icon">🧠</span>
+                        <span class="tag">Java</span>
+                    </div>
+                    <h3>Java Desktop Application</h3>
+                    <p>A practical Java desktop application for task management and workflow automation.</p>
+                    <p class="project-stack">Java</p>
+                    <div class="project-actions">
+                        <a href="#" class="btn btn-secondary">Live Preview</a>
+                        <a href="#" class="btn btn-outline">Details</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="card-top">
+                        <span class="card-icon">🗄️</span>
+                        <span class="tag">Database</span>
+                    </div>
+                    <h3>SQL Database Management Project</h3>
+                    <p>A database management project showcasing advanced SQL queries and structured data design.</p>
+                    <p class="project-stack">SQL</p>
+                    <div class="project-actions">
+                        <a href="#" class="btn btn-secondary">Live Preview</a>
+                        <a href="#" class="btn btn-outline">Details</a>
+                    </div>
+                </article>
+                <article class="project-card">
+                    <div class="card-top">
+                        <span class="card-icon">📝</span>
+                        <span class="tag">Resources</span>
+                    </div>
+                    <h3>Academic Teaching Materials</h3>
+                    <p>Organized notes and study materials for Physics, Chemistry, Mathematics, Biology, and ICT.</p>
+                    <p class="project-stack">PDF • Documents</p>
+                    <div class="project-actions">
+                        <a href="#" class="btn btn-secondary">Live Preview</a>
+                        <a href="#" class="btn btn-outline">Details</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="experiences" class="section reveal">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">Experience</p>
+                <h2>Professional growth and academic achievements.</h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item featured">
+                    <div class="timeline-icon">🎓</div>
+                    <div class="timeline-body">
+                        <h3>Private Tutor (3+ Years)</h3>
+                        <p>Taught students from Class 8 to Class 12 in Physics, Chemistry, Mathematics, Biology, and ICT. I focus on simplifying complex concepts, strengthening academic foundations, and improving exam readiness.</p>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <div class="timeline-icon">📚</div>
+                    <div class="timeline-body">
+                        <h3>CSE Student</h3>
+                        <p>Studying Computer Science and Engineering while mastering core computing concepts and building practical technical skills.</p>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <div class="timeline-icon">💡</div>
+                    <div class="timeline-body">
+                        <h3>Self-Learning Journey</h3>
+                        <p>Continuously improving programming ability through self-study, modern technologies, and hands-on development practice.</p>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <div class="timeline-icon">🌐</div>
+                    <div class="timeline-body">
+                        <h3>Web Development Practice</h3>
+                        <p>Building responsive websites with HTML, CSS, and JavaScript while practicing UI/UX design and frontend development.</p>
+                    </div>
+                </article>
+                <article class="timeline-item">
+                    <div class="timeline-icon">🧩</div>
+                    <div class="timeline-body">
+                        <h3>Programming & Problem Solving</h3>
+                        <p>Developing logic and analytical skills through practice with Java, SQL, Python, and JavaScript.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="blog" class="section reveal">
+        <div class="container">
+            <div class="section-header">
+                <p class="section-label">Blog</p>
+                <h2>Insights from teaching, learning, and coding.</h2>
+            </div>
+            <div class="blog-grid">
+                <article class="blog-card">
+                    <div class="blog-media"></div>
+                    <div class="blog-body">
+                        <span class="blog-tag">Journey</span>
+                        <h3>My Journey as a Student and Tutor</h3>
+                        <p>How balancing academic life with teaching has shaped my view of education and technology.</p>
+                        <a href="#" class="btn btn-outline">Read Article</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-media"></div>
+                    <div class="blog-body">
+                        <span class="blog-tag">Learning</span>
+                        <h3>Why Teaching Helped Me Learn Better</h3>
+                        <p>Exploring how explaining concepts to others deepened my own understanding.</p>
+                        <a href="#" class="btn btn-outline">Read Article</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-media"></div>
+                    <div class="blog-body">
+                        <span class="blog-tag">Practice</span>
+                        <h3>How I Practice Coding Every Day</h3>
+                        <p>My daily routine for consistent coding practice and skill improvement.</p>
+                        <a href="#" class="btn btn-outline">Read Article</a>
+                    </div>
+                </article>
+                <article class="blog-card">
+                    <div class="blog-media"></div>
+                    <div class="blog-body">
+                        <span class="blog-tag">Vision</span>
+                        <h3>My Goal to Become a Software Developer</h3>
+                        <p>Sharing the roadmap I follow to become a capable software developer.</p>
+                        <a href="#" class="btn btn-outline">Read Article</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+        <div class="container contact-grid">
+            <div class="contact-panel">
+                <div class="section-header">
+                    <p class="section-label">Contact</p>
+                    <h2>Let's start something great together.</h2>
+                </div>
+                <p>If you are looking for a tutor, a collaborator, or a student developer committed to quality, feel free to reach out.</p>
+                <div class="contact-cards">
+                    <div class="info-card">
+                        <span class="info-icon">📍</span>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Bangladesh</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">🎓</span>
+                        <div>
+                            <h3>Role</h3>
+                            <p>CSE Student | Tutor</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">💬</span>
+                        <div>
+                            <h3>Availability</h3>
+                            <p>Open for tutoring and collaboration</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <form class="contact-form" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="Your email" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" placeholder="Project or message subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Write your message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>Naeem Islam</h3>
+                    <p>CSE Student • Tutor • Future Developer</p>
+                </div>
+                <nav class="footer-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#works">Works</a>
+                    <a href="#contact">Contact</a>
+                </nav>
+                <div class="footer-social">
+                    <a href="#" target="_blank" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" target="_blank" aria-label="GitHub">GitHub</a>
+                    <a href="#" target="_blank" aria-label="Twitter">Twitter</a>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Naeem Islam. All rights reserved.</p>
+                <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
